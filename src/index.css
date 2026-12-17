@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-cream-50 text-cocoa-800 font-body antialiased;
+  }
+
+  ::selection {
+    @apply bg-caramel-300 text-cocoa-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-caramel-500 px-7 py-3 font-body font-bold text-white shadow-md shadow-caramel-600/25 transition-all duration-200 hover:-translate-y-0.5 hover:bg-caramel-600 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-caramel-500 active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-cocoa-700 bg-transparent px-7 py-3 font-body font-bold text-cocoa-700 transition-all duration-200 hover:-translate-y-0.5 hover:bg-cocoa-700 hover:text-cream-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cocoa-700 active:translate-y-0;
+  }
+
+  .section-title {
+    @apply font-display text-3xl font-bold tracking-tight text-cocoa-900 sm:text-4xl;
+  }
+
+  .eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.25em] text-caramel-600;
+  }
+}
